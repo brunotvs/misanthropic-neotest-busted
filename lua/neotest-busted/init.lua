@@ -357,6 +357,7 @@ local function get_strategy_config(strategy, results_path, paths, filters)
                 filters = filters,
                 quote_strings = true,
                 busted_arguments = {
+                    "--no-coverage",
                     "--helper",
                     util.get_path_to_plugin_file("helper_scripts/start_debug.lua"),
                 },
